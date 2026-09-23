@@ -1,0 +1,127 @@
+[INFO] [launch]: All log files can be found below <home>/.ros/log/2026-03-16-09-10-35-063982-bb-36728
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [36739]
+[INFO] [create-2]: process started with pid [36740]
+[INFO] [parameter_bridge-3]: process started with pid [36741]
+[INFO] [static_transform_publisher-4]: process started with pid [36743]
+[create-2] [INFO] [1773632435.397966322] [ros_gz_sim]: Requesting list of world names.
+[static_transform_publisher-4] [INFO] [1773632435.399131129] [static_transform_publisher_0TKC6gwZAnjyA4fp]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'world' to 'blueview_p900/blueview_p900_base_link/multibeam_sonar'
+[parameter_bridge-3] [INFO] [1773632435.430569792] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/sensor/camera (gz.msgs.Image) -> /sensor/camera (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1773632435.435341650] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/sensor/camera (sensor_msgs/msg/Image) -> /sensor/camera (gz.msgs.Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1773632435.436394156] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/sensor/camera_info (gz.msgs.CameraInfo) -> /sensor/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1773632435.437386984] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/sensor/camera_info (sensor_msgs/msg/CameraInfo) -> /sensor/camera_info (gz.msgs.CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1773632435.438215972] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/sensor/depth_camera (gz.msgs.Image) -> /sensor/depth_camera (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1773632435.438807303] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/sensor/depth_camera (sensor_msgs/msg/Image) -> /sensor/depth_camera (gz.msgs.Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1773632435.439447836] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/sensor/multibeam_sonar/point_cloud (gz.msgs.PointCloudPacked) -> /sensor/multibeam_sonar/point_cloud (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1773632435.440405734] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/sensor/multibeam_sonar/point_cloud (sensor_msgs/msg/PointCloud2) -> /sensor/multibeam_sonar/point_cloud (gz.msgs.PointCloudPacked)] (Lazy 0)
+[gazebo-1] [Msg] Gazebo Sim Server v8.10.0
+[gazebo-1] [Msg] Loading SDF world file[<home>/sonar-gpu/implementation/dave_ws/install/dave_worlds/share/dave_worlds/worlds/dave_multibeam_sonar.world].
+[gazebo-1] [Msg] Serving entity system service on [/entity/system/add]
+[gazebo-1] [Msg] Create service on [/world/default/create_multiple] (async)
+[gazebo-1] [Msg] Create service on [/world/default/create_multiple/blocking] (blocking)
+[gazebo-1] [Msg] Remove service on [/world/default/remove] (async)
+[gazebo-1] [Msg] Remove service on [/world/default/remove/blocking] (blocking)
+[gazebo-1] [Msg] Pose service on [/world/default/set_pose] (async)
+[gazebo-1] [Msg] Pose service on [/world/default/set_pose/blocking] (blocking)
+[gazebo-1] [Msg] Pose service on [/world/default/set_pose_vector] (async)
+[gazebo-1] [Msg] Pose service on [/world/default/set_pose_vector/blocking] (blocking)
+[gazebo-1] [Msg] Light configuration service on [/world/default/light_config] (async)
+[gazebo-1] [Msg] Light configuration service on [/world/default/light_config/blocking] (blocking)
+[gazebo-1] [Msg] Physics service on [/world/default/set_physics] (async)
+[gazebo-1] [Msg] Physics service on [/world/default/set_physics/blocking] (blocking)
+[gazebo-1] [Msg] SphericalCoordinates service on [/world/default/set_spherical_coordinates] (async)
+[gazebo-1] [Msg] SphericalCoordinates service on [/world/default/set_spherical_coordinates/blocking] (blocking)
+[gazebo-1] [Msg] Enable collision service on [/world/default/enable_collision] (async)
+[gazebo-1] [Msg] Enable collision service on [/world/default/enable_collision/blocking] (blocking)
+[gazebo-1] [Msg] Disable collision service on [/world/default/disable_collision] (async)
+[gazebo-1] [Msg] Disable collision service on [/world/default/disable_collision/blocking] (blocking)
+[gazebo-1] [Msg] Material service on [/world/default/visual_config] (async)
+[gazebo-1] [Msg] Material service on [/world/default/visual_config/blocking] (blocking)
+[gazebo-1] [Msg] Material service on [/world/default/wheel_slip] (async)
+[gazebo-1] [Msg] Material service on [/world/default/wheel_slip/blocking] (blocking)
+[gazebo-1] [Msg] Loaded level [default]
+[gazebo-1] [Msg] Serving world controls on [/world/default/control], [/world/default/control/state] and [/world/default/playback/control]
+[gazebo-1] [Msg] Serving GUI information on [/world/default/gui/info]
+[gazebo-1] [Msg] World [default] initialized with [1ms] physics profile.
+[create-2] [INFO] [1773632436.051020469] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 36740]
+[INFO] [launch.user]: Sensor Model Uploaded
+[gazebo-1] [Wrn] [Ogre2Camera.cc:423] Ogre2Camera::SetVisibilityMask: Mask bits c0000000 are set but will be ignored as they conflict with the reserved bits used internally by the ogre2 backend.
+[gazebo-1] [Msg] Serving world SDF generation service on [/world/default/generate_world_sdf]
+[gazebo-1] [Msg] Serving world names on [/gazebo/worlds]
+[gazebo-1] [Msg] Resource path add service on [/gazebo/resource_paths/add].
+[gazebo-1] [Msg] Resource path get service on [/gazebo/resource_paths/get].
+[gazebo-1] [Msg] Resource path resolve service on [/gazebo/resource_paths/resolve].
+[gazebo-1] [Msg] Resource paths published on [/gazebo/resource_paths].
+[gazebo-1] [Msg] Server control service on [/server_control].
+[gazebo-1] [Msg] Found no publishers on /stats, adding root stats topic
+[gazebo-1] [Msg] Found no publishers on /clock, adding root clock topic
+[gazebo-1] [Msg] Loading plugin [gz-rendering-ogre2]
+[gazebo-1] [Msg] Serving scene information on [/world/default/scene/info]
+[gazebo-1] [Msg] Serving graph information on [/world/default/scene/graph]
+[gazebo-1] [Msg] Serving full state on [/world/default/state]
+[gazebo-1] [Msg] Serving full state (async) on [/world/default/state_async]
+[gazebo-1] [Msg] Publishing scene information on [/world/default/scene/info]
+[gazebo-1] [Msg] Publishing entity deletions on [/world/default/scene/deletion]
+[gazebo-1] [Msg] Publishing state changes on [/world/default/state]
+[gazebo-1] [Msg] Publishing pose messages on [/world/default/pose/info]
+[gazebo-1] [Msg] Publishing dynamic pose messages on [/world/default/dynamic_pose/info]
+[gazebo-1] [Msg] Loaded [blueview_p900::blueview_p900_base_link::multibeam_sonar] Multibeam Sonar sensor.
+[gazebo-1] [Msg] Initializing [blueview_p900::blueview_p900_base_link::multibeam_sonar] sensor.
+[gazebo-1] [Msg] Setting minimum range to 0.1 m for [blueview_p900::blueview_p900_base_link::multibeam_sonar] sensor.
+[gazebo-1] [Msg] Setting maximum range to 10 m for [blueview_p900::blueview_p900_base_link::multibeam_sonar] sensor.
+[gazebo-1] [Msg] verticalFOV: 12 degrees
+[gazebo-1] [Msg] sonarFreq: 900000 Hz
+[gazebo-1] [Msg] bandwidth: 29900 Hz
+[gazebo-1] [Msg] soundSpeed: 1500 m/s
+[gazebo-1] [Msg] maxDistance: 10 meters
+[gazebo-1] [Msg] sourceLevel: 220 dB
+[gazebo-1] [Msg] raySkips: 10
+[gazebo-1] [Msg] plotScaler: 10
+[gazebo-1] [Msg] sensorGain: 0.02
+[gazebo-1] [Msg] Debug: 0
+[gazebo-1] [Msg] BlazingSonarImage: 1
+[gazebo-1] [Msg] pointCloudTopicName: point_cloud
+[gazebo-1] [Msg] sonarImageRawTopicName: sonar_image_raw
+[gazebo-1] [Msg] sonarImageTopicName: sonar_image
+[gazebo-1] [INFO] [1773632439.829895023] [multibeam_sonar_node]: Raw data at /SonarRawData_{numbers}.csv every 1 frames
+[gazebo-1] [INFO] [1773632439.830012007] [multibeam_sonar_node]: Beam angles at SonarRawData_beam_angles.csv
+[gazebo-1] [INFO] [1773632439.830021038] [multibeam_sonar_node]: 
+[gazebo-1] [INFO] [1773632439.897503933] [multibeam_sonar_node]: 
+[gazebo-1] [INFO] [1773632439.897543599] [multibeam_sonar_node]: ==================================================
+[gazebo-1] [INFO] [1773632439.897547599] [multibeam_sonar_node]: ============   SONAR PLUGIN LOADED   =============
+[gazebo-1] [INFO] [1773632439.897550964] [multibeam_sonar_node]: ==================================================
+[gazebo-1] [INFO] [1773632439.897554335] [multibeam_sonar_node]: ============       RAY VERSION       =============
+[gazebo-1] [INFO] [1773632439.897557595] [multibeam_sonar_node]: ==================================================
+[gazebo-1] [INFO] [1773632439.897564415] [multibeam_sonar_node]: Maximum view range  [m] = 10
+[gazebo-1] [INFO] [1773632439.897569310] [multibeam_sonar_node]: Distance resolution [m] = 0.0501672
+[gazebo-1] [INFO] [1773632439.897573150] [multibeam_sonar_node]: # of Beams = 513
+[gazebo-1] [INFO] [1773632439.897577061] [multibeam_sonar_node]: # of Rays / Beam (Elevation, Azimuth) = (301, 1)
+[gazebo-1] [INFO] [1773632439.897580378] [multibeam_sonar_node]: Calculation skips (Elevation) = 10
+[gazebo-1] [INFO] [1773632439.897584053] [multibeam_sonar_node]: # of Time data / Beam = 399
+[gazebo-1] [INFO] [1773632439.897587230] [multibeam_sonar_node]: ==================================================
+[gazebo-1] [INFO] [1773632439.897590786] [multibeam_sonar_node]: 
+[gazebo-1] [sonar_wgpu] Adapter: NVIDIA GeForce RTX 4060 Laptop GPU (Vulkan, vendor=0x10de)
+[gazebo-1] [Msg] frameName: forward_sonar_optical_link
+[gazebo-1] [Msg] HFOV :2.26894
+[gazebo-1] [Msg] VFOV :0.20944
+[gazebo-1] [Msg] Debug Info: FOV Calculations
+[gazebo-1] [Msg] horizAngleMax: 1.13447, horizAngleMin: -1.13447, hFOV (radians): 2.26894
+[gazebo-1] [Msg] verticalAngleMax: 0.10472, verticalAngleMin: -0.10472, vFOV (radians): 0.20944
+[gazebo-1] [Msg] Beams Angle Min: -0.199691
+[gazebo-1] [Msg] Beams Angle Max: 0.199691
+[gazebo-1] [Msg] V Angle Max: 0.20944
+[gazebo-1] [Msg] V Angle Min: -0.20944
+[gazebo-1] [Msg] Horizontal Resolution 1 px
+[gazebo-1] [Msg] Vertical Resolution 1 px
+[gazebo-1] [Msg] Vertical Range 301 px
+[gazebo-1] [Msg] Horizontal Range 513 px
+[gazebo-1] [Msg] Vertical Ray 513 px
+[gazebo-1] [Msg] Horizontal Ray 301 px
+[gazebo-1] [Msg] Computing Hamming window for 399 frequencies.
+[gazebo-1] [Msg] Window sum before normalization: 158.563
+[gazebo-1] [Msg] Hamming window computation complete.
+[gazebo-1] [Msg] Initialized [blueview_p900::blueview_p900_base_link::multibeam_sonar] sensor.
